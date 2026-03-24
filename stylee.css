@@ -1,0 +1,124 @@
+.backgroundd{
+	
+background: linear-gradient(to bottom right, orange 50%, yellow 50%);
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+
+.cardapio-container{
+	
+background-color: rgb(255, 255, 102);
+padding: 20px;
+border-radius: 15px;
+width: 90%;
+max-width: 900px;
+box-shadow: 0 25px 50px black;
+
+display: flex;
+gap: 40px;
+align-items: flex-start;
+
+transition: transform 0.5s;
+}
+
+.cardapio-container:hover{
+	
+transform: scale(1.05);
+}
+
+.lado-esquerdo{
+	
+display: flex;
+flex-direction: column;
+}
+
+h1{
+	
+font-family: Constantia;
+font-size: 2.5rem;
+color: chocolate;
+margin: 0;
+text-shadow: 2px 2px 4px yellow;
+
+}
+
+h2{
+	
+font-family: Georgia;
+font-size: 2.5rem;
+color: black;
+margin-top: 5px;
+text-shadow: 2px 2px 4px gray;
+
+}
+
+.a{
+	
+font-family: fantasy;
+font-size: 1.5rem;
+color: black;
+margin-top: 10px;
+
+}
+
+.burguer-img{
+	
+width: 150px;
+margin: 10px 0;
+
+}
+
+.menu{
+	
+display: flex;
+gap: 30px;
+
+}
+
+.burgers, .bebidas, .ofertas{
+	
+flex: 1;
+}
+
+h3{
+	
+font-family: Georgia;
+color: black;
+text-shadow: 1px 1px 2px gray;
+
+}
+
+ul{
+	
+list-style-type: square;
+padding: 10px;
+
+}
+
+li{
+	
+margin-bottom: 5px;
+font-family: Arial;
+
+}
+
+.ofertas table{
+	
+width: 100%;
+border-collapse: collapse;
+margin-top: 10px;
+
+}
+
+.ofertas th, .ofertas td{
+	
+border: 1px solid black;
+padding: 5px;
+text-align: left;
+
+}
+
+
